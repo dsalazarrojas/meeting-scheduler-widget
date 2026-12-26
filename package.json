@@ -1,0 +1,21 @@
+{
+  "name": "meeting-scheduler-widget",
+  "private": true,
+  "description": "Free embeddable scheduling widget running on Cloudflare Workers + SQLite Durable Objects.",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "cloudflare": {
+    "label": "Embeddable Scheduling Widget",
+    "products": ["Workers", "Durable Objects"],
+    "bindings": {
+      "ADMIN_KEY": {
+        "description": "Secret password that unlocks your /admin page to set hours and manage bookings."
+      }
+    }
+  }
+}
